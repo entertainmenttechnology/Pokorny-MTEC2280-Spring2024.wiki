@@ -501,4 +501,4 @@ TECHNIQUE
 
 ### 5/22 - WEEK 15 - (IN-PERSON: V-225)
 
-FINAL PROJECTS DUE: Project Presentations / Critiques
+* FINAL PROJECTS DUE: Project Presentations / Critiques
