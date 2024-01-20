@@ -1,1 +1,9 @@
-Welcome to the Pokorny-MTEC2280-Spring2024 wiki!
+Welcome to the MTEC2280-Spring2024 Wiki!
+
+* Syllabus. 
+* Arduino Kit Requirements
+* Extra Resources
+* Slack-browser (installing app recommended)
+
+_Zoom meeting details can be found in Slack #general channel_
+
