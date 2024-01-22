@@ -1,10 +1,7 @@
 # MTEC2280-Spring2024 Wiki
 Welcome to the MTEC2280-Spring2024 Wiki!
 
-* Syllabus
-* Arduino Kit Requirements
-* Resources
-* Slack: browser-based (installing app recommended)
+Please select a section from right-side panel---->
 
 _Zoom meeting details can be found in Slack '#general' channel_
 
