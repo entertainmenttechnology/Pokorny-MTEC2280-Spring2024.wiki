@@ -27,7 +27,7 @@ _Projects must include:_
 
 At the top of your sketch (where you are coding, not the canvas output), add your name and the drawing's title as a //comment. (For example: //A Fantastic Funny Bone by Allison Berkoy). Add additional //comments explaining the concept or theme you are choosing to explore for the semester and how this first sketch ties into it.     
 
-Save the completed sketch as "SS1_[Title]" (for example, "SS1_FunnyBone"). This creates a .pde file within a folder of the same name. Compress the _folder_ into a .zip file. Send the .zip to me as a DM on Slack **before the beginning of class on 9/6** and also have the sketch ready to show for that class.    
+Save the completed sketch as "SS1_[Title]" (for example, "SS1_FunnyBone"). This creates a .pde file within a folder of the same name. Push to your GitHub repo **before the beginning of class on 2/7** and also have the sketch ready to show for that class.    
 
 ## What We Looked at   
 [Robot Clock Wake Up Machine](https://www.youtube.com/watch?v=sbjV7TUSIHs) by [Simone Giertz](https://www.youtube.com/channel/UC3KEoMzNz8eYnwBC34RaKCQ)       
