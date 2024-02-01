@@ -33,6 +33,5 @@ Save the completed sketch as "SS1_[Title]" (for example, "SS1_FunnyBone"). This 
 [Robot Clock Wake Up Machine](https://www.youtube.com/watch?v=sbjV7TUSIHs) by [Simone Giertz](https://www.youtube.com/channel/UC3KEoMzNz8eYnwBC34RaKCQ)       
 [Nintendo Labo Variety Kit](https://www.youtube.com/watch?v=fK9_IKlZ66c)    
 [Nintendo Labo used as instruments](https://www.youtube.com/watch?v=m6lY1GXTu5M)   
-[Behind the Scenes from above](https://www.youtube.com/watch?v=qm9DYorRacc)    
-[Interactive Basketball Training Experience](https://polygonfuture.studio/MOS-SAP-Ultimate-Basketball-Training-Experience)   
+[Behind the Scenes from above](https://www.youtube.com/watch?v=qm9DYorRacc)     
 [The Killing Machine](https://www.youtube.com/watch?v=dJ2ew9-Hn3A) at [MoMA](https://www.moma.org/collection/works/117954) by [Janet Cardiff + George Bures Miller](https://cardiffmiller.com/)  
