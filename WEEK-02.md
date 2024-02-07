@@ -1,4 +1,4 @@
-## Due WEDNESDAY, 2/14    
+## Due Wednesday, 2/14    
    
 ### **Read and Do:**
 
