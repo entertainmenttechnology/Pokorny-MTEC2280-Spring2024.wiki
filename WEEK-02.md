@@ -18,7 +18,6 @@ The drawing must react to the mouse in some way and must include the following:
 * Use of the random() function
 * Use of mousePressed() function
 * A developed concept and techniques moving beyond the in-class demos 
-* Include as a comment at the top of your sketch: your name, title, any instructions for the user, and a brief description of the theme you are exploring in your sketch     
   
 To particularly consider: how might the strategic use of conditional statements and the random() function create a more unpredictable and engaging user experience?
 
