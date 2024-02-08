@@ -16,7 +16,7 @@ The drawing must react to the mouse in some way and must include the following:
 * Use of declared integer and float variables   
 * At least one conditional statement using if, else if, AND else 
 * Use of the random() function
-* Use of at least one of these event functions: keyPressed(), mousePressed()   
+* Use of mousePressed() function
 * A developed concept and techniques moving beyond the in-class demos 
 * Include as a comment at the top of your sketch: your name, title, any instructions for the user, and a brief description of the theme you are exploring in your sketch     
   
