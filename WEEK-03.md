@@ -32,7 +32,7 @@ Refer to this [GitHub setup doc here](https://github.com/entertainmenttechnology
 ## What We Looked at  
 [Matrix iii](https://youtu.be/ZrKgyY5aDvA) by computer motion graphics pioneer 
 [John Whitney](https://www.awn.com/mag/issue2.5/2.5pages/2.5moritzwhitney.html). (1972) 
-[Sol LeWitt](https://drawing-series.endquote.com)
-[Wall Drawing](https://www.youtube.com/watch?v=Gc-c-pYGCrw)
+
+[Sol LeWitt](https://drawing-series.endquote.com)'s [Wall Drawing](https://www.youtube.com/watch?v=Gc-c-pYGCrw)
 
   
