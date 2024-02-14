@@ -27,7 +27,7 @@ Building upon your chosen theme, create a responsive drawing in Processing invol
    
   
 ## Getting Set Up on GitHub
-Refer to this [GitHub setup doc here](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Fall2023/wiki/Getting-Set-Up-with-GitHub). Before next week's class (on 9/20), you should have 3 folders in your repository (SS1_title, SS2_title, SS3_title) containing all assignments due until this point. Moving forward, all assignments should be pushed to your GitHub repository before the beginning of each class, not submitted via DM. If you are having major trouble with GitHub, then submit the assignment to me via DM as a last resort (and request extra help in getting set up).
+Refer to this [GitHub setup doc here](https://github.com/entertainmenttechnology/Pokorny-MTEC2280-Spring2024/wiki/GitHub-%E2%80%90-Getting-Started). Before next week's class (on 9/20), you should have 3 folders in your repository (SS1_title, SS2_title, SS3_title) containing all assignments due until this point. Moving forward, all assignments should be pushed to your GitHub repository before the beginning of each class, not submitted via DM. If you are having major trouble with GitHub, then submit the assignment to me via DM as a last resort (and request extra help in getting set up).
     
 ## What We Looked at  
 [Matrix iii](https://youtu.be/ZrKgyY5aDvA) by computer motion graphics pioneer 
