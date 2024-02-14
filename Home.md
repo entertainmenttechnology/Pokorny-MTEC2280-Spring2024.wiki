@@ -7,7 +7,9 @@ _Zoom meeting details can be found in Slack '#general' channel_
 
 ## Assignments:
 [WEEK 01 - 01/31](https://github.com/entertainmenttechnology/Pokorny-MTEC2280-Spring2024/wiki/WEEK-01)
+
 [WEEK 02 - 02/07](https://github.com/entertainmenttechnology/Pokorny-MTEC2280-Spring2024/wiki/WEEK-02:-2%E2%80%907)
+
 [WEEK 03](https://github.com/entertainmenttechnology/Pokorny-MTEC2280-Spring2024/wiki/WEEK-03:-2%E2%80%9014)
 
 ## Student Repos:
