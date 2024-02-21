@@ -1,4 +1,4 @@
-### **Midterm Project**
+### **Midterm Project - DUE 03/27**
 _In Processing, complete an interactive work inspired by your chosen theme from this semester, choosing one of these options:_  
   
 1. **Short Study Compilation:** Select three (or more) of your short studies from this past semester. Create an interactive user experience combining these sketches, so that a user may clearly navigate between the distinct experiences within a single sketch. For example, when starting the sketch, a navigational menu with rollovers may appear for choosing between the different experiences. Or perhaps each experience leads sequentially into the next one based on particular conditions or timers. The navigation may be as straight forward or as creative / experimental as you wish it to be-- as long as the experience has clear cues for navigation.     
