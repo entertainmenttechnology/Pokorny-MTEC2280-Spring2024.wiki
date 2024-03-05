@@ -16,3 +16,19 @@ _Zoom meeting details can be found in Slack '#general' channel_
 
 ## Student Repos:
 
+[Jessi G.](https://github.com/gpjessi/mtec2280)
+
+[Kikey G.](https://github.com/KikeyGuan/mtec2280)
+
+[Isaiah M.](https://github.com/IsaiahMartinez42900/Mtec2280)
+
+[Osak N.](https://github.com/osak830/MTEC2280-Noyiagbon)
+
+[Stephany P.](https://github.com/sip227/mtec2280)
+
+Sam S.
+
+[Steven T.](https://github.com/dreamsniper/MTEC-2280-Processing)
+
+[Steven Z.](https://github.com/RedzPanda01/InsAndOuts2280)
+
