@@ -26,7 +26,7 @@ _Zoom meeting details can be found in Slack '#general' channel_
 
 [Stephany](https://github.com/sip227/mtec2280)
 
-Sam
+[Sam](https://github.com/SamSam3d72/MTEC2280)
 
 [Steven T.](https://github.com/dreamsniper/MTEC-2280-Processing)
 
