@@ -22,7 +22,7 @@ Want to explore a new sensor outside of your kit? Consider a [tilt sensor](https
 **But what should I make???:**    
 This project should be driven by your interests! It can be practical, design-driven, art-driven, absurd... it's up to you to drive it. Some ideas might include: a custom, sensor-based controller for interactive visuals or a simple game in Processing; an object-based controller for sound or video (output via Processing); or a standalone interactive object or sculpture. Consider found objects and cheap materials around you, including cardboard, fabric, plastic food containers, etc. Consider using your home environment (embedding sensors to make an interactive door, chair, mirror, kitchen table, etc.) You may build off of your midterm or a prior short study for this project.   
 
-## To Include in Your Proposal (**Due Wednesday 11/15**):   
+## To Include in Your Proposal (**Due Wednesday 5/1**):   
 _ALL of the items below must be complete for the proposal to receive a green light:_ 
 * A brief description of the concept and inspiration for the project.  
 * What does it look like? Include a preliminary sketch of the project (hand-drawn or digital).
@@ -32,16 +32,16 @@ _ALL of the items below must be complete for the proposal to receive a green lig
 * Include at least 3 links to precedent research (other projects with technical, conceptual, or aesthetic overlap), with brief descriptions explaining how these precedents relate to and differ from your own project.       
 * Create a calendar of tasks: Outline the specific steps for completing the project, with a proposed week by week timeline. Include any research, tutorials to complete, project iterations, and testing.              
    
-_**Send proposals before class on 11/15 via Slack, as a PDF labeled as YourName_FinalProjectProposal.PDF.**_      
+_**Send proposals before class on 5/1 via Slack, as a PDF labeled as YourName_FinalProjectProposal.PDF.**_      
   
-## Final Deliverables (**Due Wednesday 12/20**): 
+## Final Deliverables (**Due Wednesday 5/22**): 
 * In a PDF sent via Slack:   
   * a final brief description of your project (What is the project concept? How do you use it? How is it working technically?)    
   * at least 3 photos documenting the completed project 
 * Final code submitted to GitHub as "FinalProject_title" 
 * A short video sent via Slack documenting the project in action. (This does not need to be a fancy or high production video, but it should be of a quality that you can use within 
  a portfolio.)    
-* Project set up for live exhibition and playtesting at the beginning of our class on 12/20.  
+* Project set up for live exhibition and playtesting at the beginning of our class on 5/22.  
 
 ## Code Notes:  
 * In-progress code should be consistently pushed to your GitHub repo.
@@ -53,10 +53,10 @@ _**Send proposals before class on 11/15 via Slack, as a PDF labeled as YourName_
    
 
 ## Important Dates   
-* W 11/15- Project proposal due 
-* W 11/29- WIP 1 due 
-* W 12/6- WIP 2 due / System prototype presentation. 
-* W 12/20-  Projects due / critiques / final deliverables due  
+* 5/1- Project proposal due 
+* 5/8- WIP 1 due 
+* 5/15- WIP 2 due / System prototype presentation. 
+* 5/22-  Projects due / critiques / final deliverables due  
 
  ## Additional Fabrication Tips and Resources 
   
