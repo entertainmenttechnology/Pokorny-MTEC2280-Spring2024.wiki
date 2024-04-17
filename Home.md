@@ -28,6 +28,8 @@ _Zoom meeting details can be found in Slack '#general' channel_
 
 [WEEK 11 - 04/17](https://github.com/entertainmenttechnology/Pokorny-MTEC2280-Spring2024/wiki/WEEK-11:-04%E2%80%9017)
 
+[FINAL PROJECTS](https://github.com/entertainmenttechnology/Pokorny-MTEC2280-Spring2024/wiki/FINAL-PROJECTS)
+
 ## Student Repos:
 
 [Jessi](https://github.com/gpjessi/mtec2280)
